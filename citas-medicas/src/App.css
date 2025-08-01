@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f4f7f9;
+  color: #333;
+}
+
+
+.container {
+  margin: 0 auto;
+  padding: 0 2rem; 
+}
+
+nav {
+  background-color: #ffffff;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  border-bottom: 3px solid #007bff;
+}
+
+nav a {
+  color: #0056b3;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-right: 2rem;
+  transition: color 0.2s ease-in-out;
+}
+
+nav a:hover {
+  color: #007bff;
+}
+
+
+.card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+  margin-top: 2rem;
+}
+
+
+h1, h2 {
+  color: #1d3557; 
+  border-bottom: 2px solid #f1f1f1;
+  padding-bottom: 0.5rem;
+  margin-top: 0;
+}
+
+p {
+  line-height: 1.6;
+  color: #555;
+}
+
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li a {
+  display: block;
+  padding: 1rem;
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 5px;
+  text-decoration: none;
+  color: #007bff;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+ul li a:hover {
+  background-color: #e9ecef;
+  border-color: #007bff;
+}
+
+
+.cita-detalle-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.info-item {
+  background-color: #f8f9fa;
+  padding: 1rem;
+  border-radius: 5px;
+  border-left: 4px solid #007bff;
+}
+
+.info-item.full-width {
+  grid-column: 1 / -1;
+}
+
+.info-item.indicaciones {
+  background-color: #fffbe6;
+  border-left-color: #ffc107;
+}
+
+.info-item strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #1d3557;
+}
+
+.info-item p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.status {
+  font-weight: bold;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  color: #fff;
+}
+
+.status-confirmada { background-color: #28a745; }
+.status-pendiente { background-color: #ffc107; color: #333; }
+.status-cancelada { background-color: #dc3545; }
+
+
+.actions {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #eee;
+  display: flex;
+  gap: 1rem;
+}
+
+.btn {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.btn-primary {
+  background-color: #b9dafd;
+  color: white;
+}
+
